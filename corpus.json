@@ -1,0 +1,21 @@
+{
+ "corpus": "id/jakarta/acts",
+ "path": "indonesia/jakarta/acts",
+ "acts": 34,
+ "future_branch": "future",
+ "publisher": "JDIH Provinsi DKI Jakarta (Biro Hukum Sekretariat Daerah Provinsi DKI Jakarta)",
+ "name": "Jakarta (Indonesia)",
+ "code": "ID-JK",
+ "language": "id",
+ "coverage": "34 acts, 34 dated versions from 2000-11-24 to 2026-07-10; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2000-11-24",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: JDIH Provinsi DKI Jakarta (Biro Hukum Sekretariat Daerah Provinsi DKI Jakarta).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
+ }
+}
